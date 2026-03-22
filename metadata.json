@@ -1,0 +1,5 @@
+{
+  "name": "Atoms AI Studio",
+  "description": "A web application for generating and previewing code using Gemini AI, featuring user authentication and data persistence.",
+  "requestFramePermissions": []
+}
